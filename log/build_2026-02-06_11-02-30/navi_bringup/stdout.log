@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating navi_bringup.egg-info
+writing navi_bringup.egg-info/PKG-INFO
+writing dependency_links to navi_bringup.egg-info/dependency_links.txt
+writing entry points to navi_bringup.egg-info/entry_points.txt
+writing requirements to navi_bringup.egg-info/requires.txt
+writing top-level names to navi_bringup.egg-info/top_level.txt
+writing manifest file 'navi_bringup.egg-info/SOURCES.txt'
+reading manifest file 'navi_bringup.egg-info/SOURCES.txt'
+writing manifest file 'navi_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/maffin21/navi_ws/install/navi_bringup/lib/python3.10/site-packages/navi-bringup.egg-link (link to .)
+Installing cmd_vel_and_state_csv_logger script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+Installing cmd_vel_fsm_node script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+Installing purepursuit script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+Installing turn_controller_node script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+Installing turn_controller_node2 script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+
+Installed /home/maffin21/navi_ws/build/navi_bringup
+running symlink_data
+creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index
+creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index
+creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/resource/navi_bringup -> /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/package.xml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup
+creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/launch
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/launch/bringup.launch.py -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/launch
+creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/config
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/config/nav2_params.yaml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/config
+creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/maps/greenhouse_map.yaml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps
+symbolically linking /home/maffin21/navi_ws/build/navi_bringup/maps/greenhouse_map.pgm -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps

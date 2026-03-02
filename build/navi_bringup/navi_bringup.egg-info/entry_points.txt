@@ -1,0 +1,7 @@
+[console_scripts]
+cmd_vel_and_state_csv_logger = navi_bringup.cmd_vel_and_state_csv_logger:main
+cmd_vel_fsm_node = navi_bringup.cmd_vel_fsm_node:main
+purepursuit = navi_bringup.purepursuit:main
+turn_controller_node = navi_bringup.turn_controller_node:main
+turn_controller_node2 = navi_bringup.turn_controller_node2:main
+

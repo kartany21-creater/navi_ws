@@ -1,0 +1,35 @@
+[0.519s] Invoking command in '/home/maffin21/navi_ws/build/navi_bringup': PYTHONPATH=/home/maffin21/navi_ws/build/navi_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maffin21/navi_ws/install/navi_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/maffin21/navi_ws/build/navi_bringup/build --no-deps symlink_data
+[0.728s] running develop
+[0.885s] running egg_info
+[0.885s] creating navi_bringup.egg-info
+[0.886s] writing navi_bringup.egg-info/PKG-INFO
+[0.886s] writing dependency_links to navi_bringup.egg-info/dependency_links.txt
+[0.886s] writing entry points to navi_bringup.egg-info/entry_points.txt
+[0.886s] writing requirements to navi_bringup.egg-info/requires.txt
+[0.886s] writing top-level names to navi_bringup.egg-info/top_level.txt
+[0.886s] writing manifest file 'navi_bringup.egg-info/SOURCES.txt'
+[0.887s] reading manifest file 'navi_bringup.egg-info/SOURCES.txt'
+[0.888s] writing manifest file 'navi_bringup.egg-info/SOURCES.txt'
+[0.918s] running build_ext
+[0.919s] Creating /home/maffin21/navi_ws/install/navi_bringup/lib/python3.10/site-packages/navi-bringup.egg-link (link to .)
+[0.919s] Installing cmd_vel_and_state_csv_logger script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+[0.919s] Installing cmd_vel_fsm_node script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+[0.919s] Installing purepursuit script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+[0.920s] Installing turn_controller_node script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+[0.920s] Installing turn_controller_node2 script to /home/maffin21/navi_ws/install/navi_bringup/lib/navi_bringup
+[0.920s] 
+[0.920s] Installed /home/maffin21/navi_ws/build/navi_bringup
+[0.920s] running symlink_data
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index/packages
+[0.920s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/resource/navi_bringup -> /home/maffin21/navi_ws/install/navi_bringup/share/ament_index/resource_index/packages
+[0.920s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/package.xml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/launch
+[0.920s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/launch/bringup.launch.py -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/launch
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/config
+[0.920s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/config/nav2_params.yaml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/config
+[0.920s] creating /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps
+[0.920s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/maps/greenhouse_map.yaml -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps
+[0.921s] symbolically linking /home/maffin21/navi_ws/build/navi_bringup/maps/greenhouse_map.pgm -> /home/maffin21/navi_ws/install/navi_bringup/share/navi_bringup/maps
+[0.945s] Invoked command in '/home/maffin21/navi_ws/build/navi_bringup' returned '0': PYTHONPATH=/home/maffin21/navi_ws/build/navi_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maffin21/navi_ws/install/navi_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/maffin21/navi_ws/build/navi_bringup/build --no-deps symlink_data
